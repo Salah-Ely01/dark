@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دارك - للمقاولات العقارية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الهيدر وشريط التنقل -->
+    <header>
+        <div class="logo">دارك <span>العقارية</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#properties">العقارات</a></li>
+                <li><a href="#about">من نحن</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- قسم الرئيسية / البحث -->
+    <section id="home" class="search-container">
+        <h1>ابحث عن منزل أحلامك</h1>
+        <div class="search-box">
+            <select id="type-filter">
+                <option value="all">كل الأنواع</option>
+                <option value="apartment">شقة</option>
+                <option value="villa">فيلا</option>
+            </select>
+            <select id="city-filter">
+                <option value="all">كل المدن</option>
+                <option value="tetouan">تطوان</option>
+                <option value="tangier">طنجة</option>
+            </select>
+            <button id="search-btn">بحث</button>
+        </div>
+    </section>
+
+    <!-- قسم عرض العقارات -->
+    <main id="properties">
+        <h2 class="section-title">أحدث العقارات المتاحة</h2>
+        <div class="properties-grid" id="properties-container">
+            <!-- غايمشي هنا الكود ديال العقارات بواسطة JavaScript -->
+        </div>
+    </main>
+
+    <!-- قسم من نحن -->
+    <section id="about" class="about-section">
+        <h2 class="section-title">من نحن</h2>
+        <div class="about-content">
+            <p>نحن وكالة <strong>دارك العقارية</strong>، رائدون في مجال التسويق والعقارات بجهة الشمال. نهدف إلى تسهيل عملية البحث عن السكن المناسب أو الاستثمار العقاري المثالي لعملائنا بأفضل الأسعار وأعلى جودة خدماتية.</p>
+        </div>
+    </section>
+
+    <!-- قسم اتصل بنا -->
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">اتصل بنا</h2>
+        <div class="contact-container">
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('تم إرسال رسالتك بنجاح!');">
+                <input type="text" placeholder="الاسم الكامل" required>
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <textarea placeholder="رسالتك أو استفسارك عن العقار..." rows="5" required></textarea>
+                <button type="submit">إرسال الرسالة</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <p>&copy; 2026 موقع دارك العقاري. كل الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
